@@ -35,6 +35,16 @@ It should work on 5.3.7 as well, but we strongly advise you NOT to run
 such old versions of PHP, because of potential security and performance
 issues, as well as missing features.
 
+Static Public Landing Page
+==========================
+
+The public static landing page is available at
+https://badruzaman12.github.io/cipasung-web/. GitHub Pages publishes
+``pages/index.html`` and the two Cipasung photos from ``assets/img``.
+
+This static page does not run CodeIgniter or connect to a database. Registration,
+login, and administration features are therefore unavailable on the public page.
+
 ************
 Installation
 ************
